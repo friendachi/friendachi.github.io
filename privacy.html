@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacy · Purrway</title>
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="fonts/mitr.css">
+<style>
+:root{--ink:#2a2e37;--mute:#5f5130;--card:#fff;--page:#ffd95c;--soft:#fff0c2;--link:#174ea6}
+:root[data-look=dark]{--ink:#fff3d6;--mute:#d3c29a;--card:#483e2a;--page:#483e2a;--soft:#54482f;--link:#ffcf3f}
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);font:300 17px/1.6 Mitr,system-ui,sans-serif;overflow-wrap:break-word}
+nav{max-width:720px;margin:auto;padding:14px 16px;display:flex;flex-wrap:wrap;gap:4px 18px;align-items:center}
+nav a{color:var(--ink);font-weight:400;padding:8px 0}nav button{margin-inline-start:auto;font:inherit;font-weight:400;color:var(--ink);background:var(--soft);border:0;border-radius:12px;min-height:44px;padding:0 16px;cursor:pointer}
+main{max-width:720px;margin:0 auto 32px;background:var(--card);border-radius:26px;padding:26px 24px 30px}
+h1{font-size:27px;line-height:1.25;font-weight:500;margin:0 0 6px;text-wrap:balance}h2{font-size:19px;line-height:1.3;font-weight:500;margin:24px 0 4px}
+p,ul{margin:0 0 10px}ul{padding-inline-start:22px}li{margin:0 0 6px}b{font-weight:500}a{color:var(--link)}
+.when{color:var(--mute);font-size:15px}.sum{background:var(--soft);border-radius:16px;padding:12px 16px;margin-top:14px;font-weight:400}
+.icon{border-radius:30px;display:block;margin:0 0 18px}
+:root:not([data-l=th]) section[lang=th],:root[data-l=th] section[lang=en]{display:none}
+.in body,.in main{background:var(--card)}.in nav{display:none}.in main{padding:14px 14px 18px;margin:0;border-radius:0;font-size:16px}.in h1{font-size:21px}.in h2{font-size:17px}
+:focus-visible{outline:3px solid #1b5fd9;outline-offset:2px}
+@media(max-width:752px){main{border-radius:26px 26px 0 0;margin-bottom:0;min-height:calc(100vh - 80px)}}
+</style>
+<script>
+// Thai for Thai readers, English for everyone else; the game passes its own language and look
+const P=new URLSearchParams(location.search),R=document.documentElement;
+const say=l=>{R.dataset.l=R.lang=l==='th'?'th':'en'};
+say(P.get('l')||(navigator.language||'').slice(0,2));
+if(P.get('in'))R.classList.add('in');if(P.get('look')==='dark')R.dataset.look='dark';
+</script>
+</head>
+<body>
+<nav><a href="index.html">Purrway</a><a href="help.html">Help / ช่วยเหลือ</a><a href="privacy.html">Privacy / ความเป็นส่วนตัว</a><button onclick="say(R.dataset.l==='th'?'en':'th')">ไทย / English</button></nav>
+<main>
+<section lang="th">
+<h1>นโยบายความเป็นส่วนตัวของ Purrway</h1>
+<p class="when">ปรับปรุงล่าสุด 30 ธันวาคม 2569</p>
+<p class="sum">สรุป: Purrway ไม่ต้องสมัครสมาชิก ผู้พัฒนาไม่มีเซิร์ฟเวอร์เก็บข้อมูลของคุณ ความคืบหน้าอยู่ในเครื่องของคุณ โฆษณาจะแสดงเมื่อคุณเลือกดูเองเท่านั้น</p>
+<h2>ใครดูแลเกมนี้</h2>
+<p>นโยบายนี้ใช้กับเกม Purrway บน iPhone, iPad และ Android คำว่า “เรา” หมายถึงผู้พัฒนา Purrway ตามชื่อที่แสดงในหน้าเกมบน App Store และ Google Play</p>
+<h2>ข้อมูลที่อยู่ในเครื่องของคุณ</h2>
+<p>เกมบันทึกด่าน ปลา แมว ของแต่งบ้าน ภาษา และการตั้งค่าไว้ในเครื่อง เราไม่ได้รับข้อมูลนี้ ถ้าคุณเปิดการสำรองข้อมูลของ Apple หรือ Google ไว้ ข้อมูลเกมอาจถูกสำรองไปในบัญชีของคุณเอง ตามเงื่อนไขของ Apple หรือ Google</p>
+<h2>โฆษณา</h2>
+<p>คุณเลือกดูโฆษณาสั้น ๆ เพื่อรับรางวัลได้ ไม่มีโฆษณาคั่นระหว่างเล่น โฆษณามาจาก Google AdMob ซึ่งอาจเก็บข้อมูล เช่น ที่อยู่ IP และตำแหน่งโดยประมาณที่ได้จาก IP รหัสโฆษณาหรือรหัสอื่นของเครื่อง ข้อมูลเครื่อง การโต้ตอบกับโฆษณา และข้อมูลการทำงานของแอพ เพื่อแสดงและวัดผลโฆษณา และป้องกันการทุจริต</p>
+<p>ในประเทศที่กฎหมายกำหนด เกมจะขอความยินยอมก่อน และคุณเปลี่ยนใจได้ในเมนูของเกม บน iPhone และ iPad การติดตามข้ามแอพจะเกิดขึ้นเมื่อคุณอนุญาตเท่านั้น อ่านเพิ่มที่ <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">วิธีที่ Google ใช้ข้อมูล</a> และ <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">นโยบายความเป็นส่วนตัวของ Google</a></p>
+<h2>การซื้อ</h2>
+<p>ถ้าคุณซื้อ “ปิดโฆษณาถาวร” Apple หรือ Google เป็นผู้รับชำระเงิน เราไม่เห็นเลขบัตรของคุณ เกมรับรู้เพียงว่ามีการซื้อแล้ว เพื่อปิดโฆษณาและกู้คืนการซื้อ</p>
+<h2>รูปที่คุณแชร์</h2>
+<p>รูปแมวจะออกจากเกมเมื่อคุณกดแชร์และเลือกปลายทางเอง ถ้าคุณเลือกบันทึกรูป iPhone จะขออนุญาตเพิ่มรูปลงในคลังภาพ เกมไม่อ่านรูปอื่นของคุณ</p>
+<h2>สิ่งที่เราไม่ทำ</h2>
+<p>เราไม่ขอชื่อ รายชื่อติดต่อ ตำแหน่งจาก GPS กล้อง หรือไมโครโฟน และเราไม่ขายข้อมูลที่ระบุตัวคุณเพื่อเงิน</p>
+<h2>การเก็บและลบข้อมูล</h2>
+<p>ข้อมูลเกมอยู่จนกว่าคุณจะลบ เปิดเมนูแล้วแตะ “เริ่มเกมใหม่ทั้งหมด” หรือลบแอพ ข้อมูลสำรองลบได้ในการตั้งค่าของ Apple หรือ Google รหัสโฆษณารีเซ็ตหรือลบได้ในการตั้งค่าเครื่อง</p>
+<h2>สิทธิของคุณ</h2>
+<p>กฎหมายในประเทศของคุณอาจให้สิทธิขอดู แก้ไข ลบ หรือคัดค้านการใช้ข้อมูล และร้องเรียนต่อหน่วยงานคุ้มครองข้อมูล ติดต่อเราได้เสมอ ถ้าคุณส่งข้อความมา เราใช้อีเมลและเนื้อหาของคุณเพื่อตอบเท่านั้น สำหรับข้อมูลที่ Google เก็บ เราอาจแนะนำให้คุณติดต่อ Google โดยตรง</p>
+<h2>เด็ก</h2>
+<p>Purrway ทำสำหรับผู้เล่นอายุ 13 ปีขึ้นไป เราไม่ตั้งใจเก็บข้อมูลของเด็กที่อายุน้อยกว่านั้น</p>
+<h2>การเปลี่ยนแปลงและติดต่อ</h2>
+<p>ถ้านโยบายเปลี่ยน เราจะแก้หน้านี้และวันที่ด้านบน ติดต่อเราได้ทางช่องติดต่อผู้พัฒนาในหน้าเกมบน App Store หรือ Google Play</p>
+</section>
+<section lang="en">
+<h1>Purrway privacy policy</h1>
+<p class="when">Last updated 30 December 2026</p>
+<p class="sum">In short: Purrway needs no account, and its developer runs no server that stores your data. Your progress stays on your device. Ads appear only when you choose to watch one.</p>
+<h2>Who runs this game</h2>
+<p>This policy covers the Purrway game for iPhone, iPad and Android. “We” means the developer of Purrway, named on the game’s App Store and Google Play pages.</p>
+<h2>What stays on your device</h2>
+<p>The game saves your levels, fish, cats, decorations, language and settings on your device. We do not receive them. If you have Apple or Google device backup turned on, the saved game may be copied to your own account under Apple’s or Google’s terms.</p>
+<h2>Ads</h2>
+<p>You can choose to watch a short ad for a reward. No ad interrupts a level. Ads come from Google AdMob, which may collect data such as your IP address and the rough location it suggests, an advertising ID or other device identifiers, device details, how you interact with ads, and how the app performs. It uses this to show and measure ads and to prevent fraud.</p>
+<p>Where the law requires it, the game asks for your consent first, and you can change your mind in the game’s menu. On iPhone and iPad, tracking across apps happens only if you allow it. Read more in <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">how Google uses data</a> and <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google’s privacy policy</a>.</p>
+<h2>Purchases</h2>
+<p>If you buy “Remove ads for good”, Apple or Google takes the payment. We never see your card number. The game learns only that the purchase was made, so that it can turn ads off and restore the purchase.</p>
+<h2>Pictures you share</h2>
+<p>A cat picture leaves the game only when you tap share and pick where it goes. If you choose to save it, iPhone asks for permission to add it to your photo library. The game does not read your other photos.</p>
+<h2>What we do not do</h2>
+<p>We do not ask for your name, contacts, GPS location, camera or microphone, and we do not sell information that identifies you for money.</p>
+<h2>Keeping and deleting data</h2>
+<p>Saved game data stays until you delete it. Open the menu and tap “Erase everything and restart”, or delete the app. Backups can be removed in your Apple or Google settings. You can reset or delete your advertising ID in your device settings.</p>
+<h2>Your rights</h2>
+<p>The law where you live may let you see, correct or delete your data, object to its use, and complain to a data protection authority. You can always contact us. If you write to us, we use your address and message only to reply. For data that Google holds, we may point you to Google.</p>
+<h2>Children</h2>
+<p>Purrway is made for players aged 13 and over. We do not knowingly collect data from younger children.</p>
+<h2>Changes and contact</h2>
+<p>If this policy changes, we will update this page and the date above. Reach us through the developer contact on the game’s App Store or Google Play page.</p>
+</section>
+</main>
+</body>
+</html>

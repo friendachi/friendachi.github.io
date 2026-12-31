@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Help · Purrway</title>
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="fonts/mitr.css">
+<style>
+:root{--ink:#2a2e37;--mute:#5f5130;--card:#fff;--page:#ffd95c;--soft:#fff0c2;--link:#174ea6}
+:root[data-look=dark]{--ink:#fff3d6;--mute:#d3c29a;--card:#483e2a;--page:#483e2a;--soft:#54482f;--link:#ffcf3f}
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);font:300 17px/1.6 Mitr,system-ui,sans-serif;overflow-wrap:break-word}
+nav{max-width:720px;margin:auto;padding:14px 16px;display:flex;flex-wrap:wrap;gap:4px 18px;align-items:center}
+nav a{color:var(--ink);font-weight:400;padding:8px 0}nav button{margin-inline-start:auto;font:inherit;font-weight:400;color:var(--ink);background:var(--soft);border:0;border-radius:12px;min-height:44px;padding:0 16px;cursor:pointer}
+main{max-width:720px;margin:0 auto 32px;background:var(--card);border-radius:26px;padding:26px 24px 30px}
+h1{font-size:27px;line-height:1.25;font-weight:500;margin:0 0 6px;text-wrap:balance}h2{font-size:19px;line-height:1.3;font-weight:500;margin:24px 0 4px}
+p,ul{margin:0 0 10px}ul{padding-inline-start:22px}li{margin:0 0 6px}b{font-weight:500}a{color:var(--link)}
+.when{color:var(--mute);font-size:15px}.sum{background:var(--soft);border-radius:16px;padding:12px 16px;margin-top:14px;font-weight:400}
+.icon{border-radius:30px;display:block;margin:0 0 18px}
+:root:not([data-l=th]) section[lang=th],:root[data-l=th] section[lang=en]{display:none}
+.in body,.in main{background:var(--card)}.in nav{display:none}.in main{padding:14px 14px 18px;margin:0;border-radius:0;font-size:16px}.in h1{font-size:21px}.in h2{font-size:17px}
+:focus-visible{outline:3px solid #1b5fd9;outline-offset:2px}
+@media(max-width:752px){main{border-radius:26px 26px 0 0;margin-bottom:0;min-height:calc(100vh - 80px)}}
+</style>
+<script>
+// Thai for Thai readers, English for everyone else; the game passes its own language and look
+const P=new URLSearchParams(location.search),R=document.documentElement;
+const say=l=>{R.dataset.l=R.lang=l==='th'?'th':'en'};
+say(P.get('l')||(navigator.language||'').slice(0,2));
+if(P.get('in'))R.classList.add('in');if(P.get('look')==='dark')R.dataset.look='dark';
+</script>
+</head>
+<body>
+<nav><a href="index.html">Purrway</a><a href="help.html">Help / ช่วยเหลือ</a><a href="privacy.html">Privacy / ความเป็นส่วนตัว</a><button onclick="say(R.dataset.l==='th'?'en':'th')">ไทย / English</button></nav>
+<main>
+<section lang="th">
+<h1>ช่วยเหลือ</h1>
+<h2>เล่นอย่างไร</h2>
+<p>แตะแมวที่มีทางว่างข้างหน้า แมวจะเดินออกทางหัวเสมอ พาแมวกลับบ้านให้ครบทุกตัวก็ผ่านด่าน ดูวิธีเล่นซ้ำได้ที่เมนู แล้วแตะ “ดูวิธีเล่นอีกครั้ง”</p>
+<h2>ของบนกระดาน</h2>
+<ul>
+<li><b>ป้ายลูกศร</b> แมวที่เดินถึงจะเลี้ยวตามลูกศร</li>
+<li><b>ป้ายหมุน</b> หมุนไปหนึ่งช่วงทุกครั้งที่แมวออกหนึ่งตัว</li>
+<li><b>แมวหลับ</b> จะตื่นเมื่อแมวที่อยู่ติดกันเดินออกไป</li>
+<li><b>กล่องมีเลข</b> หายไปเมื่อแมวออกครบตามเลข</li>
+<li><b>ประตูมีเลข</b> ปิดเมื่อแมวออกครบตามเลข รีบพาแมวที่ต้องผ่านออกก่อน</li>
+<li><b>อุโมงค์</b> แมวเข้าปากหนึ่งแล้วโผล่อีกปากที่สีเดียวกัน</li>
+<li><b>แมวผูกไหมพรม</b> ต้องออกติดกันสองตัว</li>
+</ul>
+<h2>แตะผิดแล้วจบด่านหรือไม่</h2>
+<p>ด่านแรก ๆ แตะผิดได้ ด่านที่มีรูปหัวใจจะจบเมื่อแตะผิดครั้งที่สาม เล่นด่านเดิมใหม่ได้เสมอ และไม่เสียอะไรที่เก็บไว้</p>
+<h2>หาแมวพิเศษอย่างไร</h2>
+<p>เก็บรอยเท้าทองที่ซ่อนอยู่ใต้แมวให้ครบ แล้วแมวพิเศษจะไปซ่อนในด่านหนึ่ง ผ่านด่านนั้นโดยแตะผิดไม่เกินสองครั้ง</p>
+<h2>เล่นตอนไม่มีเน็ตได้ไหม</h2>
+<p>ได้ ทุกด่านและบ้านแมวเล่นได้โดยไม่ต้องต่อเน็ต มีแค่การดูโฆษณาเพื่อรับรางวัลที่ต้องใช้เน็ต</p>
+<h2>กดดูโฆษณาแล้วไม่ได้รางวัล</h2>
+<p>ต้องดูจนครบก่อนปิดจึงได้รางวัล บางครั้งไม่มีโฆษณาให้ดู ลองใหม่ทีหลังได้ และไม่ดูเลยก็เล่นได้ทุกด่าน</p>
+<h2>ย้ายไปเครื่องใหม่</h2>
+<p>เกมเซฟไว้ในเครื่อง ถ้าคุณกู้เครื่องใหม่จากข้อมูลสำรองของ Apple หรือ Google ที่สำรองเกมไว้ ความคืบหน้าจะตามมาด้วย ย้ายระหว่าง iPhone กับ Android ไม่ได้ และถ้าลบแอพโดยไม่มีข้อมูลสำรอง ความคืบหน้าจะหายไป</p>
+<h2>ไม่รู้สึกว่าสั่น</h2>
+<p>ดูว่าเมนูของเกมเปิดการสั่นไว้ และการสั่นในการตั้งค่าเครื่องเปิดอยู่ iPad ไม่มีการสั่น</p>
+<h2>ไม่มีเสียง</h2>
+<p>ดูว่าเมนูของเกมเปิดเสียงไว้ เพิ่มระดับเสียง และปิดโหมดเงียบ</p>
+<h2>ยังไม่หาย</h2>
+<p>ติดต่อเราได้ทางช่องติดต่อผู้พัฒนาในหน้าเกมบน App Store หรือ Google Play บอกรุ่นเครื่อง หมายเลขด่าน และสิ่งที่เกิดขึ้น จะช่วยให้แก้ได้เร็วขึ้น</p>
+</section>
+<section lang="en">
+<h1>Help</h1>
+<h2>How to play</h2>
+<p>Tap a cat whose way ahead is clear. It always walks out head first. Bring every cat home to finish the level. To see it again, open the menu and tap “Show me how to play”.</p>
+<h2>Things on the board</h2>
+<ul>
+<li><b>Arrow sign:</b> a cat that reaches it turns the way it points.</li>
+<li><b>Spinning sign:</b> it makes a quarter turn each time a cat leaves.</li>
+<li><b>Sleeping cat:</b> it wakes when a cat touching it leaves.</li>
+<li><b>Numbered box:</b> it goes away once that many cats have left.</li>
+<li><b>Numbered gate:</b> it shuts once that many cats have left, so send the cats that need it first.</li>
+<li><b>Tunnel:</b> a cat goes in one end and comes out of the end with the same colour.</li>
+<li><b>Cats tied with yarn:</b> the two must leave one right after the other.</li>
+</ul>
+<h2>Do wrong taps end a level?</h2>
+<p>Not in the first levels. Where you see hearts, the third wrong tap ends the level. You can always try it again, and you lose nothing you have collected.</p>
+<h2>How do I find special cats?</h2>
+<p>Collect the golden paw prints hidden under cats. When you have enough, the special cat hides in a level. Finish that level with no more than two wrong taps.</p>
+<h2>Can I play offline?</h2>
+<p>Yes. Every level and the cats’ home work without a connection. Only watching an ad for a reward needs one.</p>
+<h2>I watched an ad but got no reward</h2>
+<p>The reward comes when you watch the ad to the end before closing it. Sometimes there is no ad to show; try again later. You can play every level without watching any.</p>
+<h2>Moving to a new phone</h2>
+<p>The game is saved on your device. If you set up the new one from an Apple or Google backup that includes the game, your progress comes along. It cannot move between iPhone and Android, and deleting the app without a backup erases it.</p>
+<h2>I feel no vibration</h2>
+<p>Check that vibration is on in the game’s menu and in your device settings. iPads do not vibrate.</p>
+<h2>There is no sound</h2>
+<p>Check that sound is on in the game’s menu, turn the volume up, and switch silent mode off.</p>
+<h2>Still stuck?</h2>
+<p>Reach us through the developer contact on the game’s App Store or Google Play page. Your device model, the level number and what happened will help us fix it sooner.</p>
+</section>
+</main>
+</body>
+</html>
